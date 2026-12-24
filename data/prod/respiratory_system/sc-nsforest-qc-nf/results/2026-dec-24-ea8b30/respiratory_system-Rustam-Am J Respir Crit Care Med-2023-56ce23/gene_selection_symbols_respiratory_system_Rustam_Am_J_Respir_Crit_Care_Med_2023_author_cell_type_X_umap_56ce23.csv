@@ -1,0 +1,106 @@
+clusterName,gene
+Mast cells,TPSB2
+Mast cells,TPSAB1
+"T cells, interferon-stimulated",IFIT2
+"T cells, interferon-stimulated",IFIT1
+"T cells, central memory and naïve",LTB
+"T cells, central memory and naïve",IL7R
+"CD8+ enriched T, common subtype",CD3D
+"CD8+ enriched T, common subtype",CCL5
+"CD8+ enriched T, common subtype",CD7
+"T cells, resident memory",LINC02446
+"T cells, resident memory",ENSG00000277734
+"T cells, resident memory",IKZF3
+"T cells, resident memory",MGAT4A
+T-NK intermediate cells,NKG7
+T-NK intermediate cells,TUBA4A
+Natural killer cells,PRF1
+Natural killer cells,FGFBP2
+"Dendritic cells, plasmacytoid",SCT
+"Dendritic cells, plasmacytoid",PLD4
+B cells,MS4A1
+Plasma cells,ENSG00000211895
+"Endothelial cells, lymphatic",CCL21
+"Endothelial cells, lymphatic",MMRN1
+"Endothelial cells, venous; fenestrated",ACKR1
+"Endothelial cells, venous; fenestrated",PLVAP
+"Endothelial cells, smooth muscle-like",RGS5
+"Endothelial cells, smooth muscle-like",FAM162B
+"Endothelial cells, smooth muscle-like",PLVAP
+"Endothelial cells, smooth muscle-like",NDUFA4L2
+"Endothelial cells, arterial",DKK2
+"Endothelial cells, arterial",GJA5
+"Endothelial cells, capillary, common",GPIHBP1
+"Endothelial cells, capillary, common",FCN3
+"Endothelial cells, capillary, aerocyte-enriched",EDNRB
+"Endothelial cells, capillary, aerocyte-enriched",HPGD
+"Glial, Schwann cells",PLP1
+Pericytes,LAMC3
+Undetermined or mixed,PLCG2
+Undetermined or mixed,MAFB
+"T cells, undefined",PLCG2
+"T cells, undefined",ZFP36L2
+Ionocytes,TMPRSS11E
+Ionocytes,FOXI1
+Neuroendocrine cells,GRP
+Neuroendocrine cells,CHGA
+"Chondrocytes, cartilage cells",HAPLN1
+"Chondrocytes, cartilage cells",SNORC
+"Fibroblasts, adventitial-enriched",CCL19
+"Fibroblasts, adventitial-enriched",SFRP2
+"Fibroblasts, alveolar-enriched",INMT
+"Fibroblasts, alveolar-enriched",LUM
+"Fibroblasts, matrix and myofibroblasts",COL8A1
+"Fibroblasts, matrix and myofibroblasts",DPT
+"Fibroblasts, matrix and myofibroblasts",MMP2
+"Fibroblasts, matrix and myofibroblasts",MFAP4
+"Fibroblasts, common subtype",LAMA2
+"Fibroblasts, common subtype",FBLN2
+"Smooth muscle cells, vascular enriched 1",STEAP4
+"Smooth muscle cells, vascular enriched 1",TINAGL1
+"Smooth muscle cells, vascular enriched 2",RERGL
+"Smooth muscle cells, airway-enriched",DES
+"Smooth muscle cells, airway-enriched",RAMP1
+Myoepithelial cells,KRT17
+Myoepithelial cells,ACTG2
+"Ciliated cells, secretory-like",CFAP144
+"Ciliated cells, secretory-like",SMIM22
+"Ciliated cells, major (common) subtype",RP1
+"Ciliated cells, major (common) subtype",DNAH5
+"Ciliated cells, major (common) subtype",MS4A8
+Pre-ciliated (deuterosomal) cells,CDC20B
+Pre-ciliated (deuterosomal) cells,CDC20
+"Glandular, serous cells",LTF
+"Glandular, serous cells",PRR4
+"Glandular, mucous cells",BPIFB2
+"Glandular, mucous cells",AZGP1
+"Secretory cells, major (common) subtype",VMO1
+"Secretory cells, major (common) subtype",FAM3D
+"Secretory cells, mucous",SERPINB11
+"Secretory cells, mucous",MUC5B
+"Secretory cells, mucous",CP
+Hybrid cells,CYP2F1
+Hybrid cells,CXCL6
+Hybrid cells,SCNN1B
+Hybrid cells,CEACAM6
+Terminal airway-enriched secretory cells,TMEM45A
+Terminal airway-enriched secretory cells,SFTPB
+Intermediate cells,SERPINB5
+Intermediate cells,SERPINB3
+Basal cells,KRT15
+Basal cells,KRT5
+"Alveolar epithelial cells, type 1",AGER
+"Alveolar epithelial cells, type 2",SFTPA1
+"Alveolar epithelial cells, type 2",SFTPA2
+"Macrophages, non-inflammatory, M2-like",APOC1
+"Macrophages, non-inflammatory, M2-like",FABP4
+"Macrophages, M1-2 intermediate",STAB1
+"Macrophages, M1-2 intermediate",C1QC
+"Dendritic cells, conventional (myeloid)",CLEC10A
+"Dendritic cells, conventional (myeloid)",ARL4C
+"Macrophages, inflammatory, M1-like",IL4I1
+"Macrophages, inflammatory, M1-like",CALHM6
+"Macrophages, inflammatory, M1-like",MARCO
+Monocytes,FCN1
+Monocytes,EREG
+Neutrophils,CSF3R
