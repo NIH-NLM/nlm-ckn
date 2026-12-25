@@ -1,8 +1,4 @@
 clusterName,gene
-Adipocyte,ENSG00000166819
-Adipocyte,ENSG00000181092
-Myocyte (cardiac),ENSG00000183230
-Myocyte (cardiac),ENSG00000203867
 Immune (DC/macrophage),ENSG00000163694
 Immune (mast cell),ENSG00000197253
 Immune (B cell),ENSG00000156738
@@ -15,3 +11,9 @@ Pericyte/SMC,ENSG00000169282
 Schwann cell,ENSG00000179915
 Schwann cell,ENSG00000021645
 Fibroblast,ENSG00000011465
+Adipocyte,ENSG00000166819
+Adipocyte,ENSG00000181092
+Myocyte (cardiac),ENSG00000183230
+Myocyte (cardiac),ENSG00000203867
+"Myocyte (cardiac, cytoplasmic)",ENSG00000198125
+"Myocyte (cardiac, cytoplasmic)",ENSG00000175084
