@@ -47,6 +47,7 @@ jobs:
           sparse-checkout: |
             python/src/ProductionDataSpecification.py
             python/src/ProductionDataValidator.py
+            python/src/logging_setup.py
           sparse-checkout-cone-mode: false
 
       - name: Set up Python
@@ -55,7 +56,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install pandas
+        run: pip install pandas structlog
 
       - name: Run validator
         env:
