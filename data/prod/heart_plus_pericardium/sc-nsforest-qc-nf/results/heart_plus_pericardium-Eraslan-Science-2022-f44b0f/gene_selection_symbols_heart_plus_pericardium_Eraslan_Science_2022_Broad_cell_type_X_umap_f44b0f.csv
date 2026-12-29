@@ -1,8 +1,4 @@
 clusterName,gene
-Adipocyte,PLIN1
-Adipocyte,ADIPOQ
-Myocyte (cardiac),CTNNA3
-Myocyte (cardiac),RBM20
 Immune (DC/macrophage),RBM47
 Immune (mast cell),TPSB2
 Immune (B cell),MS4A1
@@ -15,3 +11,9 @@ Pericyte/SMC,KCNAB1
 Schwann cell,NRXN1
 Schwann cell,NRXN3
 Fibroblast,DCN
+Adipocyte,PLIN1
+Adipocyte,ADIPOQ
+Myocyte (cardiac),CTNNA3
+Myocyte (cardiac),RBM20
+"Myocyte (cardiac, cytoplasmic)",MB
+"Myocyte (cardiac, cytoplasmic)",DES
