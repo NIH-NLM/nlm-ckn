@@ -1,14 +1,4 @@
 clusterName,gene
-NK-like,CMC1
-NK-like,KLRC1
-abT cell,CD3D
-abT cell,ENSG00000277734
-B cell,CD79A
-B cell,MS4A1
-Plasma,DERL3
-Plasma,TNFRSF17
-gdT cell 2,MKI67
-gdT cell 2,TOP2A
 Hepatocyte,TF
 Hepatocyte,APOH
 Cholangiocyte,KRT7
@@ -19,6 +9,8 @@ LSEC 1,SPARCL1
 LSEC 1,MGP
 Portal endothelial,RSPO3
 Portal endothelial,INMT
+"LSEC 2,3",CLEC4G
+"LSEC 2,3",OIT3
 Non-inflammatory Macs,VCAM1
 Non-inflammatory Macs,MARCO
 Inflammatory Macs,ENSG00000257764
@@ -29,3 +21,13 @@ Erythroid,SLC4A1
 Erythroid,AHSP
 gdT cell 1,GNLY
 gdT cell 1,FGFBP2
+NK-like,CMC1
+NK-like,KLRC1
+abT cell,CD3D
+abT cell,ENSG00000277734
+B cell,CD79A
+B cell,MS4A1
+Plasma,DERL3
+Plasma,TNFRSF17
+gdT cell 2,MKI67
+gdT cell 2,TOP2A
